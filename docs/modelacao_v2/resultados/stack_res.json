@@ -1,0 +1,48 @@
+{
+ "lgb_ord (argmax)": 0.4912,
+ "xgb_ord (argmax)": 0.4811,
+ "xgb_clf (argmax)": 0.4739,
+ "lgb_clf (argmax)": 0.4729,
+ "lgb_r1 (argmax)": 0.4712,
+ "mlp (argmax)": 0.3845,
+ "melhor_simples+pesos [aninhado]": 0.4862,
+ "melhor_simples+pesos por fold": [
+  0.4854,
+  0.4793,
+  0.4822,
+  0.4741,
+  0.5044
+ ],
+ "blend [aninhado]": 0.4928,
+ "blend por fold": [
+  0.4869,
+  0.4877,
+  0.4878,
+  0.4875,
+  0.5098
+ ],
+ "blend+pesos [aninhado]": 0.4925,
+ "blend+pesos por fold": [
+  0.4884,
+  0.4856,
+  0.4884,
+  0.484,
+  0.5085
+ ],
+ "stack [aninhado]": 0.4634,
+ "stack por fold": [
+  0.4549,
+  0.4554,
+  0.4723,
+  0.4389,
+  0.494
+ ],
+ "stack+pesos [aninhado]": 0.4689,
+ "stack+pesos por fold": [
+  0.4564,
+  0.4594,
+  0.4731,
+  0.4554,
+  0.4934
+ ]
+}

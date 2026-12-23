@@ -1,0 +1,1 @@
+{"fold_f1": [0.5163, 0.4985, 0.4758, 0.4762, 0.5034], "train_f1": [0.9139, 0.866, 0.8613, 0.898, 0.826], "iters": [1137, 926, 918, 1050, 857], "opts": {"pkl": "outputs/modelos/folds_viz.pkl", "lgb": {"num_leaves": 31, "min_child_samples": 60, "colsample_bytree": 0.2, "learning_rate": 0.06}}, "oof_f1": 0.4945, "fold_std": 0.0158, "gap": 0.3785}

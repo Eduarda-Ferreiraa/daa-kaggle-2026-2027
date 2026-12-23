@@ -1,0 +1,1 @@
+{"fold_f1": [0.5012, 0.5036, 0.4985, 0.4795, 0.5092], "train_f1": [0.9657, 0.934, 0.9405, 0.9534, 0.9471], "iters": [669, 645, 679, 653, 668], "opts": {"pkl": "outputs/modelos/folds_viz.pkl", "lgb": {"learning_rate": 0.03, "n_estimators": 4000}}, "oof_f1": 0.4989, "fold_std": 0.0101, "gap": 0.4492}
